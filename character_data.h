@@ -30,7 +30,7 @@ typedef struct {
 } Character;
 
 // ACTION ADVANCERS
-const CharacterData sunday_data =
+static const CharacterData sunday_data =
 {
     "Harmony",
     96.0,
@@ -45,7 +45,7 @@ const CharacterData sunday_data =
     5.0
 };
 
-const CharacterData sparkle_data =
+static const CharacterData sparkle_data =
 {
     "Harmony",
     101.0,
@@ -60,7 +60,7 @@ const CharacterData sparkle_data =
     5.0
 };
 
-const CharacterData bronya_data =
+static const CharacterData bronya_data =
 {
     "Harmony",
     99.0,
@@ -76,7 +76,7 @@ const CharacterData bronya_data =
 };
 
 // DPS
-const CharacterData anaxa_data =
+static const CharacterData anaxa_data =
 {
     "Erudition",
     97.0,
@@ -91,7 +91,7 @@ const CharacterData anaxa_data =
     5.0
 };
 
-const CharacterData dhil_data =
+static const CharacterData dhil_data =
 {
     "Destruction",
     102.0,
@@ -106,7 +106,7 @@ const CharacterData dhil_data =
     5.0
 };
 
-const CharacterData destructiontb_data = {
+static const CharacterData destructiontb_data = {
     "Destruction",
     100.0,
     0.0,
@@ -121,7 +121,7 @@ const CharacterData destructiontb_data = {
 };
 
 // SUPPORTS
-const CharacterData tribbie_data =
+static const CharacterData tribbie_data =
 {
     "Harmony",
     96.0,
@@ -136,7 +136,7 @@ const CharacterData tribbie_data =
     5.0
 };
 
-const CharacterData ruanmei_data =
+static const CharacterData ruanmei_data =
 {
     "Harmony",
     104.0,
@@ -151,7 +151,7 @@ const CharacterData ruanmei_data =
     5.0
 };
 
-const CharacterData tingyun_data =
+static const CharacterData tingyun_data =
 {
     "Harmony",
     112.0,
@@ -167,7 +167,7 @@ const CharacterData tingyun_data =
 };
 
 // SUSTAINS
-const CharacterData huohuo_data =
+static const CharacterData huohuo_data =
 {
     "Abundance",
     98.0,
@@ -182,7 +182,7 @@ const CharacterData huohuo_data =
     5.0
 };
 
-const CharacterData dhpt_data =
+static const CharacterData dhpt_data =
 {
     "Preservation",
     97.0,
@@ -197,7 +197,7 @@ const CharacterData dhpt_data =
     5.0
 };
 
-const Character allcharacters[] = {
+static const Character allcharacters[] = {
     // ACTION ADVANCERS
     {"sunday", &sunday_data},
     {"sparkle", &sparkle_data},
@@ -219,10 +219,12 @@ const Character allcharacters[] = {
     // SUPPORTS
     {"tribbie", &tribbie_data},
     {"ruan mei", &ruanmei_data},
+    {"ruanmei", &ruanmei_data},
     {"tingyun", &tingyun_data},
 
     // SUSTAINS
     {"huohuo", &huohuo_data},
+    {"huo huo", &huohuo_data},
     {"dan heng pt", &dhpt_data},
     {"dhpt", &dhpt_data},
     {"dan heng permansor terrae", &dhpt_data},
