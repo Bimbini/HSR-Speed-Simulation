@@ -355,7 +355,7 @@ void runSimulation(TeamMember team[4], const char names[4][32], int dpsIdx, int 
     }
 
     // check if already did the amount of turns wanted
-    printf("------------------------------------------------------------------\n");
+    printf("------------------------------------------------------------------------------------------\n");
     printf("Target DPS (%s) Actions: %d\nAchieved: %d\n", names[dpsIdx], totalDesired, team[dpsIdx].actionCount);
 
     if (team[dpsIdx].actionCount >= totalDesired)
@@ -384,7 +384,7 @@ void runSimulation(TeamMember team[4], const char names[4][32], int dpsIdx, int 
             int displayReqSPD = (int)ceil(reqSPD);
             double diff = reqSPD - team[i].currentSPD;
 
-            printf("  %s: Current %d (%.2f) -> Required %d (%.2f) [+SPD (%.2f)]\n", names[i], displayCurrSPD, team[i].currentSPD, displayReqSPD, reqSPD, diff);
+            printf("  %s: Current %d (%.2f) -> Required %d (%.2f) [SPD (%.2f)]\n", names[i], displayCurrSPD, team[i].currentSPD, displayReqSPD, reqSPD, diff);
         }
 
         printf("\n");
